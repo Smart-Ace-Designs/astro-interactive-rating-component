@@ -21,8 +21,8 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Overpass",
+      provider: fontProviders.google(),
       cssVariable: "--font-overpass",
       weights: [400, 700],
       styles: ["normal"],
